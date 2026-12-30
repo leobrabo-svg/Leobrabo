@@ -1,0 +1,6 @@
+{
+  "name": "Rostro",
+  "description": "Separe e organize fotos de eventos automaticamente por reconhecimento facial direto no navegador.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
